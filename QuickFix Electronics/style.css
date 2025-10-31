@@ -1,0 +1,118 @@
+/* --- Global & Base Styles --- */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* Light background for contrast */
+    color: #333;
+    line-height: 1.6;
+}
+
+.content {
+    padding: 20px;
+    max-width: 1200px; /* Limits content width on large screens */
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    color: #007bff; /* Primary QuickFix Blue */
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    font-weight: 600;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 1.8em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: 500;
+}
+
+nav a:hover, nav a.active {
+    background-color: #0056b3; /* Darker blue on hover/active */
+    transform: translateY(-1px);
+}
+
+/* --- Product Grid Layout --- */
+.product-grid {
+    /* CSS Grid is used to create a responsive, flexible layout */
+    display: grid;
+    /* auto-fit ensures the columns fill the space */
+    /* minmax ensures cards are at least 300px wide, or less if space is constrained */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Spacing between cards */
+    padding: 10px 0;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-8px); /* Card lifts up nicely on hover */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+    width: 100%;
+    /* Fixed height ensures all product images have a consistent look */
+    height: 220px; 
+    object-fit: cover; /* Crops the image nicely to fit the frame */
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+}
+
+.product-card h3 {
+    color: #333;
+    margin: 10px 0 5px 0;
+    font-size: 1.4em;
+}
+
+.product-card .price {
+    font-weight: bold;
+    color: #dc3545; /* A bright red for price emphasis */
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+.product-card .description {
+    color: #555;
+    font-size: 0.9em;
+    padding: 0 5px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
